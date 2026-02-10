@@ -2,24 +2,96 @@
 <html lang="es">
   <head>
     <meta charset="UTF-8" />
-    <title>Currículum Vitae - Nombre Apellido</title>
+    <title>Currículum Vitae</title>
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <link href="style.css" rel="stylesheet" />
-  </head>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+    />
 
+    <link rel="stylesheet" href="style.css" />
+  </head>
   <body>
-    <div id="cv">
-      <div id="left-container">
-        <div id="contact-info"></div>
-        <div id="education-info"></div>
-        <div id="skills-info"></div>
-        <div id="languages"></div>
-      </div>
-      <div id="right-container">
-        <div id="header"></div>
-        <div id="profesional-title"></div>
-        <div id="work-experience"></div>
-      </div>
+    <div class="cv">
+      <aside class="sidebar">
+        <div class="profile">
+          <img src="foto.png" alt="Foto de perfil" />
+        </div>
+
+        <section>
+          <h2>Contacto</h2>
+          <ul class="contact">
+            <li><i class="fa fa-phone"></i> +34 686 10 26 17</li>
+            <li><i class="fa fa-envelope"></i> toonibrojo15@gmail.com</li>
+            <li>
+              <i class="fa-brands fa-github"></i
+              ><a href="http://github.com/ToniBARROJ" target="_blank"
+                >TONIBARROJ</a
+              >
+            </li>
+            <li><i class="fa fa-location-dot"></i> Manacor, España</li>
+          </ul>
+        </section>
+        <br />
+        <section>
+          <h2>Educación</h2>
+          <div class="item">
+            <h3>Frontend Developer</h3>
+            <p>Tokio School</p>
+            <span>2024-2025</span>
+          </div>
+        </section>
+        <br />
+        <section>
+          <h2>Habilidades</h2>
+          <ul class="skills">
+            <li>Comunicación</li>
+            <li>Gestión del tiempo</li>
+            <li>HTML / CSS / JS</li>
+            <li>Trabajo en equipo</li>
+          </ul>
+        </section>
+      </aside>
+
+      <main class="content">
+        <header>
+          <h1>Toni Barceló Rojo</h1>
+          <h4>Frontend Developer</h4>
+          <p class="summary">
+            Soy un frontend developer enfocado en HTML, CSS y JS.
+          </p>
+        </header>
+
+        <section>
+          <h2>Experiencia Laboral</h2>
+
+          <div class="timeline">
+            <div class="job">
+              <span class="date">2025 – 2025</span>
+              <h3>LBS WEB</h3>
+              <p>
+                Descripción clara de responsabilidades, logros y resultados
+                obtenidos.
+              </p>
+            </div>
+
+            <!-- <div class="job">
+              <span class="date">2019 – 2021</span>
+              <h3>Empresa / Puesto</h3>
+              <p>Funciones principales y aportes relevantes.</p>
+            </div> -->
+          </div>
+        </section>
+
+        <!-- <section>
+          <h2>Referencias</h2>
+          <p>Disponibles a solicitud</p>
+        </section> -->
+      </main>
     </div>
   </body>
 </html>
