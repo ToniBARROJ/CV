@@ -1,31 +1,164 @@
+/* RESET */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+/* CONFIGURACIÓN A4 */
 @page {
     size: A4;
     margin: 0;
 }
 
 body {
-    margin: 50px;
-    border: 1px solid black;
-    height: 297mm;
+    font-family: 'Inter', sans-serif;
+    background: #ccc;
+}
+
+/* CONTENEDOR PRINCIPAL */
+.cv {
     width: 210mm;
-}
-
-#cv {
+    height: 297mm;
     display: grid;
-    grid-template-columns: 30% 70%;
-    min-height: 100%;
+    grid-template-columns: 32% 68%;
+    margin: auto;
+    background: #f5f3ee;
 }
 
-
-#left-container {
-    background-color: rgba(255, 0, 0, 0.2);
-    height: 100%;
+/* SIDEBAR */
+.sidebar {
+    background: #2f3a40;
+    color: #fff;
+    padding: 30px 25px;
 }
 
-#right-container {
-    background-color: rgba(0, 0, 255, 0.2);
+.sidebar h2 {
+    font-size: 14px;
+    text-transform: uppercase;
+    margin-bottom: 12px;
+    border-bottom: 1px solid rgba(255,255,255,0.3);
+    padding-bottom: 6px;
 }
 
-#header {
-    background-color: rgba(0, 255, 0, 0.2);
+.profile {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.profile img {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+.contact li {
+    list-style: none;
+    font-size: 13px;
+    margin-bottom: 8px;
+}
+
+a{
+    color: #fff;
+
+}
+
+a:hover {
+    color: rgba(72, 163, 255, 0.63);
+}
+
+.contact i {
+    width: 18px;
+}
+
+.item h3 {
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.item p,
+.item span {
+    font-size: 12px;
+    opacity: 0.85;
+}
+
+.skills li {
+    list-style: none;
+    font-size: 13px;
+    margin-bottom: 6px;
+}
+
+/* CONTENIDO */
+.content {
+    padding: 40px 45px;
+    color: #333;
+}
+
+header h1 {
+    font-size: 32px;
+    font-weight: 700;
+}
+
+header h4 {
+    font-size: 16px;
+    font-weight: 400;
+    color: #666;
+    margin-bottom: 15px;
+}
+
+.summary {
+    font-size: 14px;
+    line-height: 1.6;
+    margin-bottom: 30px;
+}
+
+/* SECCIONES */
+.content section {
+    margin-bottom: 30px;
+}
+
+.content h2 {
+    font-size: 16px;
+    text-transform: uppercase;
+    border-bottom: 2px solid #ddd;
+    padding-bottom: 6px;
+    margin-bottom: 20px;
+}
+
+/* TIMELINE */
+.timeline {
+    border-left: 2px solid #ddd;
+    padding-left: 20px;
+}
+
+.job {
+    margin-bottom: 20px;
+    position: relative;
+}
+
+.job::before {
+    content: "";
+    width: 10px;
+    height: 10px;
+    background: #2f3a40;
+    border-radius: 50%;
+    position: absolute;
+    left: -26px;
+    top: 4px;
+}
+
+.date {
+    font-size: 12px;
+    color: #777;
+}
+
+.job h3 {
+    font-size: 15px;
+    margin: 4px 0;
+}
+
+.job p {
+    font-size: 14px;
+    line-height: 1.5;
 }
